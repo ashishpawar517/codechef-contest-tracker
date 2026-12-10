@@ -1,1 +1,1 @@
-export const MAX_CONTEST_NUMBER = 268
+export const MAX_CONTEST_NUMBER = 269
